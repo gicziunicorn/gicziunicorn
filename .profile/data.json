@@ -1,7 +1,7 @@
 {
- "key": "ce746fb9",
+ "key": "adb6c559",
  "stars": 1,
- "contributions": 225,
+ "contributions": 182,
  "repos": 12,
  "followers": 2,
  "languages": [
@@ -105,9 +105,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
