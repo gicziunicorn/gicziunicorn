@@ -1,13 +1,13 @@
 {
- "key": "c31505b8",
+ "key": "819c64ff",
  "stars": 1,
- "contributions": 197,
+ "contributions": 212,
  "repos": 12,
  "followers": 2,
  "languages": [
   [
    "Rust",
-   150914
+   164152
   ],
   [
    "PHP",
@@ -20,10 +20,6 @@
   [
    "JavaScript",
    21105
-  ],
-  [
-   "Python",
-   16277
   ],
   [
    "HTML",
@@ -127,16 +123,20 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 11,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 2,
   "longest": 11
  },
  "pins": [],
