@@ -1,13 +1,13 @@
 {
- "key": "492b6fae",
+ "key": "aa5bd765",
  "stars": 1,
- "contributions": 222,
+ "contributions": 224,
  "repos": 12,
  "followers": 2,
  "languages": [
   [
    "Rust",
-   193722
+   232134
   ],
   [
    "PHP",
@@ -27,43 +27,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 29,
-    "today": false
-   },
-   {
-    "c": 10,
-    "day": 30,
-    "today": false
-   },
-   {
-    "c": 5,
-    "day": 1,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 2,
-    "today": false
-   },
-   {
-    "c": 11,
-    "day": 3,
-    "today": false
-   },
-   {
-    "c": 7,
-    "day": 4,
-    "today": false
-   },
-   {
-    "c": 8,
-    "day": 5,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -133,10 +96,23 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 3,
     "day": 19,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
